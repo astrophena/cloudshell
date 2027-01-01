@@ -3,7 +3,7 @@ module go.astrophena.name/cloudshell
 go 1.27
 
 require (
-	go.astrophena.name/base v0.26.0
+	go.astrophena.name/base v0.26.2
 	golang.org/x/crypto v0.62.0
 	golang.org/x/oauth2 v0.38.0
 	golang.org/x/term v0.49.0
